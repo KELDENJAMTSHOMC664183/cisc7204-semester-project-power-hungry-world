@@ -1,0 +1,3 @@
+# Source and methodology documentation
+
+DATA_SOURCES_AND_DISTRIBUTION.md and MISSING_INPUTS_AND_DEPENDENCIES.md describe this candidate. The copied DATA_PIPELINE.md, SUPPLEMENTARY_SOURCES_RESOLUTION.md, TECHNICAL_FINDINGS.md and ANSWERS_GENERATION_MIX_AND_DRIVERS.md are historical project records, retained unchanged for evidence. They contain stale claims (eight figures, exact reconciliation, proposed Dash references or older unresolved states). The archive README, current Codebook and review results notebook take precedence for status and interpretation. No restricted original PDF, private email, IEA raw file or individual video is supplied.

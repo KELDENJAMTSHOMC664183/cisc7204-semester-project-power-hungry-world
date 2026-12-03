@@ -1,0 +1,7 @@
+# Additional packages imported by the team03/ pipeline scripts (inferred from imports; full pipeline not rerun).
+-r requirements.txt
+plotly
+kaleido
+pymupdf
+python-docx
+# Optional interactive notebook UI: jupyterlab

@@ -1,0 +1,82 @@
+﻿dataset,field,observed_pandas_dtype,missing_rows,definition
+analysis_country_year.csv,code,int64,0,UN statistical reporting-area identifier; retain combined territories; preserve leading zeroes when reading as text
+analysis_country_year.csv,area,str,0,"UN reporting-area label, not necessarily a sovereign state"
+analysis_country_year.csv,iso2,str,55,Two-letter mapping identifier; missing for some entities
+analysis_country_year.csv,iso3,str,133,Three-letter mapping identifier; missing for some entities
+analysis_country_year.csv,admin,str,100,"Mapped administrative polygon name, not proof of identical historical boundary"
+analysis_country_year.csv,region,str,0,Five-continent classification; World appears only in regional output
+analysis_country_year.csv,subregion,str,0,UN-style geographic subregion
+analysis_country_year.csv,year,int64,0,Observation year; applied analysis 1990–2022; Pakistan source fiscal alignment qualified
+analysis_country_year.csv,Industry,float64,669,Reported/adjusted industrial final electricity consumption (TWh)
+analysis_country_year.csv,Transport,float64,4398,Reported transport final electricity (TWh); missing not zero; nil-railway interpretation limited
+analysis_country_year.csv,Residential,float64,231,Reported residential final electricity consumption (TWh)
+analysis_country_year.csv,Services_Other,float64,157,"Sum of available agriculture/fishing/other service components (TWh), min_count=1"
+analysis_country_year.csv,FEC,float64,0,"Separate published/adjusted final electricity total (TWh), not necessarily exact four-sector sum"
+analysis_country_year.csv,flag_germany_linked,int64,0,"1 for Germany linked 1990 estimate, else 0"
+analysis_country_year.csv,flag_fec_recomputed,int64,0,"1 for Pakistan industry/FEC correction 1990–1992, else 0"
+analysis_country_year.csv,flag_reported_nil,int64,0,"1 for Pakistan transport recorded nil 2017–2022, else 0; railway evidence narrower than all transport"
+analysis_country_year.csv,flag_indonesia_heesi,int64,0,"1 for nine Indonesian transport fills, else 0"
+analysis_region_year.csv,region,str,0,Five-continent classification; World appears only in regional output
+analysis_region_year.csv,year,int64,0,Observation year; applied analysis 1990–2022; Pakistan source fiscal alignment qualified
+analysis_region_year.csv,Industry,float64,0,Reported/adjusted industrial final electricity consumption (TWh)
+analysis_region_year.csv,Transport,float64,0,Reported transport final electricity (TWh); missing not zero; nil-railway interpretation limited
+analysis_region_year.csv,Residential,float64,0,Reported residential final electricity consumption (TWh)
+analysis_region_year.csv,Services_Other,float64,0,"Sum of available agriculture/fishing/other service components (TWh), min_count=1"
+analysis_region_year.csv,FEC,float64,0,"Separate published/adjusted final electricity total (TWh), not necessarily exact four-sector sum"
+country_region.csv,code,int64,0,UN statistical reporting-area identifier; retain combined territories; preserve leading zeroes when reading as text
+country_region.csv,area,str,0,"UN reporting-area label, not necessarily a sovereign state"
+country_region.csv,iso2,str,2,Two-letter mapping identifier; missing for some entities
+country_region.csv,subregion_code,int64,0,UN geographic subregion classification code; mapping metadata
+country_region.csv,subregion,str,0,UN-style geographic subregion
+country_region.csv,region,str,0,Five-continent classification; World appears only in regional output
+country_region.csv,iso3,str,5,Three-letter mapping identifier; missing for some entities
+country_region.csv,admin,str,4,"Mapped administrative polygon name, not proof of identical historical boundary"
+country_region.csv,matched,int64,0,"Stored polygon metadata match indicator, 1 matched / 0 unmatched"
+electricity_consumption_1990_2023.csv,REF_AREA,int64,0,Numeric UN reporting-area code in cleaned source
+electricity_consumption_1990_2023.csv,TIME_PERIOD,int64,0,"UN observation year, 1990–2023 in cleaned extract"
+electricity_consumption_1990_2023.csv,TRANSACTION,str,0,UN energy transaction code; mapping described below
+electricity_consumption_1990_2023.csv,OBS_VALUE,float64,0,Source numeric quantity; pipeline interprets as TJ and divides by 3600
+electricity_consumption_1990_2023.csv,ESTIMATE,str,0,"Original UN estimate status Y/N, distinct from four decision flags"
+electricity_consumption_1990_2023.csv,UNIT,str,0,Original source unit label HSO retained; original XML metadata absent
+natural_earth_index.csv,UN_A3,int64,0,Natural Earth UN-style three-digit area identifier; may differ from combined UNdata reporting code
+natural_earth_index.csv,ISO_A3,str,0,Natural Earth three-letter ISO-style code; sentinel values possible
+natural_earth_index.csv,ISO_A2,str,1,Natural Earth two-letter ISO-style code; sentinel values possible
+natural_earth_index.csv,ADMIN,str,0,Natural Earth administrative feature name
+natural_earth_index.csv,NAME,str,0,Natural Earth feature display name
+sensitivity_analysis.csv,scenario,str,0,Counterfactual decision specification in stored sensitivity output
+sensitivity_analysis.csv,world_fec_1990,float64,0,"1990 reporting FEC under scenario (TWh), stored rounded output"
+sensitivity_analysis.csv,world_fec_2022,float64,0,"2022 reporting FEC under scenario (TWh), stored rounded output"
+sensitivity_analysis.csv,fixed_sample_countries,int64,0,Number of areas in scenario fixed sample selected by availability at the baseline; count
+sensitivity_analysis.csv,top30_share_2022_pct,float64,0,"Top 30 FEC / all-reporting 2022 FEC, percent"
+sensitivity_analysis.csv,industry_share_1990_pct,float64,0,Industry as percentage of reported four-sector sum in 1990
+supplementary_source_register.csv,country,str,0,Statistical country/source subject label
+supplementary_source_register.csv,gap,str,0,Country/sector/year coverage issue assessed
+supplementary_source_register.csv,source,str,0,Publication or dataset examined
+supplementary_source_register.csv,decision,str,0,Accepted/rejected/unresolved source decision; historic records may be stale
+supplementary_source_register.csv,reason / caveat,str,0,"Reason, source boundary or qualification for decision"
+supplementary_source_register.csv,licence,str,0,"Historic source-register statement, not a verified blanket licence"
+supplementary_source_register.csv,source_url,str,4,Publisher or source URL; availability is not permission
+undata_sector_gap_table_1990_2022.csv,code,int64,0,UN statistical reporting-area identifier; retain combined territories; preserve leading zeroes when reading as text
+undata_sector_gap_table_1990_2022.csv,area,str,0,"UN reporting-area label, not necessarily a sovereign state"
+undata_sector_gap_table_1990_2022.csv,FEC_2022_TWh,float64,0,"2022 final electricity quantity, TWh; gap table may use rounded source values"
+undata_sector_gap_table_1990_2022.csv,Industry,str,0,"Textual missing-year summary (complete/ABSENT/missing years), not a numeric sector quantity"
+undata_sector_gap_table_1990_2022.csv,Transport,str,0,"Textual missing-year summary (complete/ABSENT/missing years), not a numeric sector quantity"
+undata_sector_gap_table_1990_2022.csv,Residential,str,0,"Textual missing-year summary (complete/ABSENT/missing years), not a numeric sector quantity"
+undata_sector_gap_table_1990_2022.csv,Services/Other,str,0,"Textual missing-year summary (complete/ABSENT/missing years), not a numeric sector quantity"
+undata_sector_gap_table_1990_2022.csv,share_%,float64,0,Area share of gap-table reporting denominator in percent
+undata_sector_gap_table_1990_2022.csv,cum_%,float64,0,"Cumulative share in sorted gap table, percent"
+undata_sector_gap_table_1990_2022.csv,any_gap,bool,0,Boolean: at least one assessed sector has incomplete reporting
+validation_crosscheck.csv,country,str,0,Statistical country/source subject label
+validation_crosscheck.csv,year,int64,0,Observation year; applied analysis 1990–2022; Pakistan source fiscal alignment qualified
+validation_crosscheck.csv,un_fec_twh,float64,0,"UN applied final electricity consumption (TWh), rounded for cross-check output"
+validation_crosscheck.csv,owid_demand_twh,float64,0,"OWID electricity demand (TWh), rounded; different accounting boundary from FEC"
+validation_crosscheck.csv,ratio,float64,0,"un_fec_twh / owid_demand_twh; stored rounded ratio, not percentage"
+validation_crosscheck.csv,status,str,0,ok when original unrounded ratio falls within heuristic 0.85–0.95 band; otherwise flag
+validation_crosscheck.csv,reason,str,76,"Original validator explanatory note; a hypothesis or accounting interpretation, not causal proof"
+validation_jumps.csv,code,int64,0,UN statistical reporting-area identifier; retain combined territories; preserve leading zeroes when reading as text
+validation_jumps.csv,area,str,0,"UN reporting-area label, not necessarily a sovereign state"
+validation_jumps.csv,year,int64,0,Observation year; applied analysis 1990–2022; Pakistan source fiscal alignment qualified
+validation_jumps.csv,prev_year,int64,0,Previous observed year within sorted area series; not necessarily adjacent calendar year
+validation_jumps.csv,prev_fec_twh,float64,0,"FEC at previous observed year, TWh, rounded to two decimals"
+validation_jumps.csv,fec_twh,float64,0,"FEC at current observed year, TWh, rounded to two decimals"
+validation_jumps.csv,change_pct,float64,0,100*(current FEC - previous FEC)/previous FEC; rounded percent; listed when absolute change exceeds 50%
