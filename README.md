@@ -3,6 +3,8 @@
 **The Power-Hungry World: Comparing Global Electricity Consumption Across Sectors**
 University of Macau, CISC7204 Data Science and Data Visualization, 2026/2027 Semester 1. Research period 1990–2022.
 Team: UN CHI KIT, Kelden Jamtsho, Gan Ruiyan, He Yifei, Sheng Tian, Tang Jing.
+
+> **About this copy.** This repository is Kelden Jamtsho's portfolio copy of the Team 03 project, with the full commit history. The original team repository is [UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03). My role in the team was data collection, preprocessing, supplementary national sources and validation. Portfolio: https://keldenjamtshomc664183.github.io/data-science-portfolio/
 Final archive date: 30 November 2026. Public repository: see `GitHub_URL.txt`.
 
 This archive contains the project's applied datasets, the two Jupyter notebooks, the codebook, the figures and dashboard, the pipeline source code and supporting project records. The final report (`cisc7204-Class_G-Team_03-FinalReport.pdf`) and final presentation (`cisc7204-Class_G-Team_03-FinalPPT.pptx`) are submitted as separate files.
