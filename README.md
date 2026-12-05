@@ -15,7 +15,7 @@ This archive contains the project's applied datasets, the two Jupyter notebooks,
 |---|---|
 | Final report (PDF, 49 pages) and its Word source | `Final_Submission/cisc7204-Class_G-Team_03-FinalReport.pdf` / `.docx` |
 | Final presentation (30 slides) | `Final_Submission/cisc7204-Class_G-Team_03-FinalPPT.pptx` |
-| Project archive (the submitted zip) | `Final_Submission/cisc7204-Class_G-Team_03-FinalProjectArchive.zip` (temporary copy for team download) and GitHub **Releases** → `v1.0-final-submission` |
+| Project archive (the submitted zip) | Not stored in this copy. The files in this repository are the archive contents; the zip itself is in the [original team repository](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03) |
 | Team introductory video (5 November) | `CISC7204-Class_G-Team_03_TeamProjectIntroVideo.mp4` (repository root; also in `Project_Documents/`) |
 
 The folders below are the unzipped contents of the project archive. Earlier drafts, proposal versions and working files remain available in the commit history.
